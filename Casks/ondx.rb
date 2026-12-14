@@ -5,27 +5,27 @@ cask "ondx" do
   on_macos do
     on_arm do
       sha256 "7fe770574f32d2eb3c12da68bc8ea253c7a1350a62dfc5b6abba5e73457c91a1"
-      url "https://github.com/openndx/openndx-core/releases/download/v#{version}/ondx_darwin_arm64.tar.gz"
+      url "https://github.com/openndx/openndx/releases/download/v#{version}/ondx_darwin_arm64.tar.gz"
     end
     on_intel do
       sha256 "3f0da253ce64be4d033bf1feb0f100afd5d0fc1400bd49329f522d152822199a"
-      url "https://github.com/openndx/openndx-core/releases/download/v#{version}/ondx_darwin_amd64.tar.gz"
+      url "https://github.com/openndx/openndx/releases/download/v#{version}/ondx_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
       sha256 "80c7d71099b76bc86e30009d34adb1efecab000f82681c67c36a45b76122064d"
-      url "https://github.com/openndx/openndx-core/releases/download/v#{version}/ondx_linux_arm64.tar.gz"
+      url "https://github.com/openndx/openndx/releases/download/v#{version}/ondx_linux_arm64.tar.gz"
     end
     on_intel do
       sha256 "91f860eea9206b6148477e66826d8f57fff2781ddfc8aaafcf0acf3fff40d286"
-      url "https://github.com/openndx/openndx-core/releases/download/v#{version}/ondx_linux_amd64.tar.gz"
+      url "https://github.com/openndx/openndx/releases/download/v#{version}/ondx_linux_amd64.tar.gz"
     end
   end
 
   name "ondx"
   desc "OpenNDX management CLI"
-  homepage "https://github.com/openndx/openndx-core"
+  homepage "https://github.com/openndx/openndx"
 
   livecheck do
     skip "Auto-generated on release."
